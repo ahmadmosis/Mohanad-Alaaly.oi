@@ -365,8 +365,8 @@
         <a href="tel:+4917647336092"><svg class="i"><use href="#phone"/></svg>+49 176 47336092</a>
         <div><svg class="i"><use href="#pin"/></svg>33102 Paderborn, Deutschland</div>
         <div class="qr">
-          <div id="qrbox" aria-label="QR-Code zu diesem Profil"></div>
-          <div><b>Profil per QR-Code</b><small id="qrurl"></small><button type="button" id="qrdl">QR-Code herunterladen</button></div>
+          <div id="qrbox"><img src="qr-cv.png" alt="QR-Code zu diesem Profil"></div>
+          <div><b>Profil per QR-Code</b><small>ahmadmosis.github.io/Mohanad-Alaaly.oi</small><a href="QR_Mohanad_Ali.png" download><button type="button">QR-Code herunterladen</button></a></div>
         </div>
       </div>
     </div>
@@ -387,24 +387,6 @@
     links.forEach((a, k) => a.classList.toggle('active', k === i));
   }, {passive: true});
   links.forEach(a => a.addEventListener('click', () => document.getElementById('links').classList.remove('open')));
-</script>
-<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
-<script>
-  (function(){
-    var url = location.href.split('#')[0].replace(/index\.html$/, '');
-    document.getElementById('qrurl').textContent = url;
-    if (typeof qrcode === 'undefined') return;
-    var q = qrcode(0, 'M'); q.addData(url); q.make();
-    document.getElementById('qrbox').innerHTML = q.createSvgTag({cellSize: 6, margin: 2, scalable: true});
-    document.getElementById('qrdl').onclick = function(){
-      var a = document.createElement('a'); a.download = 'QR_Mohanad_Ali.png';
-      var c = document.createElement('canvas'), n = q.getModuleCount(), m = 4, s = 20;
-      c.width = c.height = (n + m*2) * s; var x = c.getContext('2d');
-      x.fillStyle = '#fff'; x.fillRect(0,0,c.width,c.height); x.fillStyle = '#0f2742';
-      for (var r=0;r<n;r++) for (var k=0;k<n;k++) if (q.isDark(r,k)) x.fillRect((k+m)*s,(r+m)*s,s,s);
-      a.href = c.toDataURL('image/png'); a.click();
-    };
-  })();
 </script>
 </body>
 </html>
