@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohanad Ali – Finanzbuchhalter | Bewerbungsprofil</title>
+<meta name="description" content="Bewerbungsprofil von Mohanad Ali, Finanzbuchhalter in Paderborn. Über 10 Jahre Erfahrung in Finanzbuchhaltung, Zahlungsverkehr und Controlling. DATEV, Diamant, SAP.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0f2742; --navy-2:#163a5f; --gold:#f7c948; --gold-d:#e0ae22;
+    --ink:#14202e; --muted:#5a6779; --bg:#f3f6fa; --card:#ffffff; --line:#e2e8f0;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  svg.i{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff;box-shadow:0 2px 14px rgba(0,0,0,.18)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .bars{display:flex;align-items:flex-end;gap:4px;height:30px}
+  .bars span{width:8px;border-radius:2px;background:#fff}
+  .bars span:nth-child(1){height:12px}.bars span:nth-child(2){height:20px}.bars span:nth-child(3){height:30px;background:var(--gold)}
+  .brand b{display:block;white-space:nowrap;font-size:20px;font-weight:800;line-height:1.1;text-transform:uppercase;letter-spacing:.5px}
+  .brand-sep{width:2px;height:40px;background:rgba(255,255,255,.35)}
+  .brand small{font-size:16px;color:var(--gold);font-weight:600}
+  .links{display:flex;gap:2px;font-weight:500;font-size:14.5px;white-space:nowrap}
+  .links a{padding:7px 12px;border-radius:999px;transition:.2s}
+  .links a:hover{color:var(--gold)}
+  .links a.active{background:var(--gold);color:var(--navy);font-weight:700}
+  .btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;padding:13px 24px;border-radius:10px;transition:.2s;cursor:pointer;border:2px solid transparent}
+  .btn-gold{background:var(--gold);color:var(--navy);border-radius:999px;white-space:nowrap;padding:11px 20px}
+  @media (max-width:1240px){.nav .btn-gold{display:none}}
+  .btn-gold:hover{background:var(--gold-d)}
+  .btn-navy{background:var(--navy);color:#fff}
+  .btn-navy:hover{background:var(--navy-2)}
+  .btn-ghost{border-color:var(--navy);color:var(--navy);background:#fff}
+  .btn-ghost:hover{background:var(--navy);color:#fff}
+  .burger{display:none;background:none;border:0;color:#fff;cursor:pointer}
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;background:#f7f9fc}
+  .hero-bg{position:absolute;top:0;right:0;bottom:0;width:46%;background:url(hero-photo.jpg) center/cover no-repeat;
+    -webkit-mask-image:linear-gradient(105deg,transparent 0%,#000 26%);mask-image:linear-gradient(105deg,transparent 0%,#000 26%)}
+  .hero-grid{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:120px;min-height:640px}
+  .pill{display:inline-block;background:var(--gold);color:var(--navy);font-weight:800;letter-spacing:3px;font-size:14px;padding:8px 20px;border-radius:10px;text-transform:uppercase}
+  h1{font-size:clamp(40px,5.2vw,68px);font-weight:800;color:var(--navy);line-height:1.02;margin:20px 0 0;letter-spacing:-1.5px}
+  .uline{width:110px;height:5px;background:var(--gold);border-radius:3px;margin:14px 0 22px}
+  .tag{font-size:clamp(18px,1.8vw,22px);font-weight:500;color:#22344a;max-width:540px}
+  .feats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:34px 0 36px;max-width:620px}
+  .feat{background:rgba(255,255,255,.85);border:1px solid var(--line);border-radius:16px;padding:18px 10px 16px;text-align:center;font-size:14.5px;font-weight:700;color:var(--navy);line-height:1.3;box-shadow:0 6px 18px rgba(15,39,66,.06);transition:.2s}
+  .feat:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(15,39,66,.12)}
+  .feat svg{width:48px;height:48px;fill:none;stroke:var(--navy);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:8px}
+  .feat svg .g{stroke:var(--gold-d)}
+  .cta{display:flex;gap:16px;flex-wrap:wrap}
+  .cta .btn{font-size:17px;padding:15px 28px;border-radius:14px}
+  .btn-gold2{background:var(--gold);color:var(--navy)}
+  .btn-gold2:hover{background:var(--gold-d)}
+  .hero-photo-m{display:none}
+
+  .strip{position:relative;margin-top:-58px;z-index:5}
+  .strip-in{background:var(--navy);color:#fff;border-radius:18px;box-shadow:0 14px 40px rgba(15,39,66,.25);display:grid;grid-template-columns:repeat(4,1fr)}
+  .strip-in > *{display:flex;align-items:center;justify-content:center;gap:14px;padding:22px 20px;border-right:1px solid rgba(255,255,255,.18);font-weight:500;font-size:16.5px}
+  .strip-in > *:last-child{border-right:0}
+  .strip-in svg{width:28px;height:28px;stroke:var(--gold)}
+  .strip-in b{font-size:18px}
+  .strip-in a:hover{color:var(--gold)}
+
+  /* Sections */
+  .eyebrow{display:flex;align-items:center;gap:18px;letter-spacing:3px;font-size:14px;font-weight:700;color:var(--muted);text-transform:uppercase}
+  .eyebrow::after{content:"";width:64px;height:3px;background:var(--gold);border-radius:2px}
+  section{padding:90px 0}
+  .sec-head{margin-bottom:40px}
+  .sec-head .eyebrow{margin-bottom:10px}
+  h2{font-size:clamp(28px,3.4vw,40px);color:var(--navy);font-weight:800;letter-spacing:-.5px}
+  .about{display:grid;grid-template-columns:1.3fr 1fr;gap:40px}
+  .about p{font-size:17px;color:#2b3a4d;margin-bottom:14px}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+  .stat strong{display:block;font-size:34px;color:var(--navy);font-weight:800;line-height:1.1}
+  .stat span{color:var(--muted);font-size:14.5px}
+  .stat.hl{background:var(--navy);border-color:var(--navy)}
+  .stat.hl strong{color:var(--gold)}.stat.hl span{color:#cfdbea}
+
+  .white{background:#fff}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card{background:var(--bg);border-radius:18px;padding:28px;border:1px solid var(--line);transition:.25s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(15,39,66,.10)}
+  .card .ic{width:52px;height:52px;border-radius:14px;background:var(--navy);display:grid;place-items:center;margin-bottom:18px}
+  .card .ic svg{stroke:var(--gold);width:26px;height:26px}
+  .card h3{font-size:18.5px;color:var(--navy);margin-bottom:4px}
+  .card .meta{font-size:14px;color:var(--muted);margin-bottom:10px;font-weight:600}
+  .card p{font-size:15px;color:#33445a}
+
+  .timeline{position:relative;margin-left:10px}
+  .timeline::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:2px;background:var(--line)}
+  .t-item{position:relative;padding:0 0 34px 38px}
+  .t-item::before{content:"";position:absolute;left:-8px;top:6px;width:18px;height:18px;border-radius:50%;background:#fff;border:4px solid var(--navy)}
+  .t-item.now::before{border-color:var(--gold-d)}
+  .t-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 26px}
+  .t-top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:baseline}
+  .t-top h3{font-size:19px;color:var(--navy)}
+  .date{font-size:13.5px;font-weight:700;color:var(--navy);background:#fff6d8;border-radius:999px;padding:4px 12px;white-space:nowrap}
+  .org{color:var(--muted);font-weight:600;margin:2px 0 10px}
+  .t-box ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px 22px}
+  .t-box li{position:relative;padding-left:20px;font-size:15px;color:#33445a}
+  .t-box li::before{content:"";position:absolute;left:2px;top:9px;width:8px;height:8px;border-radius:2px;background:var(--gold)}
+
+  .skills{display:grid;grid-template-columns:1.4fr 1fr;gap:28px}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px}
+  .panel h3{color:var(--navy);font-size:18px;margin-bottom:16px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14.5px;font-weight:600;color:#22344a}
+  .chip.k{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .lang{margin-bottom:16px}
+  .lang-top{display:flex;justify-content:space-between;font-weight:600;font-size:15px;margin-bottom:6px}
+  .lang-top span{color:var(--muted);font-weight:500}
+  .bar{height:8px;background:var(--bg);border-radius:99px;overflow:hidden}
+  .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--navy),var(--navy-2));border-radius:99px}
+
+  .contact{background:var(--navy);color:#fff;border-radius:26px;padding:56px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+  .contact h2{color:#fff}
+  .contact p{color:#cfdbea;font-size:17px;margin:12px 0 26px}
+  .c-list{display:grid;gap:14px}
+  .c-list > a,.c-list > div:not(.qr){display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:16px 18px;font-weight:600;transition:.2s}
+  .c-list a:hover{background:rgba(255,255,255,.14)}
+  .c-list svg{stroke:var(--gold)}
+  .qr{background:#fff;border-radius:18px;border-radius:18px;padding:18px;display:flex;gap:18px;align-items:center;color:var(--navy);margin-top:14px}
+  .qr #qrbox{width:120px;height:120px;flex:none}
+  .qr #qrbox img,.qr #qrbox svg{width:100%;height:100%}
+  .qr b{display:block;font-size:16px}
+  .qr small{display:block;color:var(--muted);margin:2px 0 10px;font-size:13.5px;word-break:break-all}
+  .qr button{font:inherit;font-weight:700;font-size:14px;background:var(--navy);color:#fff;border:0;border-radius:10px;padding:9px 14px;cursor:pointer}
+  footer{text-align:center;color:var(--muted);font-size:14px;padding:34px 0 40px}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:.6s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:1000px){
+    .links,.nav .btn-gold{display:none}
+    .burger{display:block}
+    .links.open{display:flex;position:absolute;top:76px;left:0;right:0;flex-direction:column;background:var(--navy);padding:14px 24px 22px;gap:6px}
+    .hero-bg{display:none}
+    .hero-grid{grid-template-columns:1fr;padding-top:36px;padding-bottom:100px;min-height:0}
+    .hero-photo-m{display:block;width:min(260px,70%);aspect-ratio:1;margin:0 auto 26px;border-radius:50%;border:6px solid #fff;box-shadow:0 16px 40px rgba(15,39,66,.22);background:url(mohanad-ali.jpg) center/cover}
+    .strip-in{grid-template-columns:1fr 1fr}
+    .strip-in > *:nth-child(2){border-right:0}
+    .strip-in > *:nth-child(-n+2){border-bottom:1px solid var(--line)}
+    .about,.skills,.contact{grid-template-columns:1fr}
+    .cards{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:640px){
+    .feats{grid-template-columns:1fr 1fr}
+    .strip-in > *{justify-content:flex-start}
+    .strip-in{grid-template-columns:1fr}
+    .strip-in > *{border-right:0;border-bottom:1px solid var(--line)}
+    .cards{grid-template-columns:1fr}
+    .t-box ul{grid-template-columns:1fr}
+    .contact{padding:34px 24px}
+    section{padding:64px 0}
+  }
+  @media print{header,.cta,.burger{display:none}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></symbol>
+    <symbol id="calc" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="2"/><rect x="8" y="5.5" width="8" height="4" rx=".8"/><path d="M8.5 13h.01M12 13h.01M15.5 13h.01M8.5 16.5h.01M12 16.5h.01M15.5 16.5h.01"/></symbol>
+    <symbol id="books" viewBox="0 0 24 24"><rect x="3" y="3" width="5" height="18" rx="1"/><rect x="9.5" y="3" width="5" height="18" rx="1"/><rect x="16" y="3" width="5" height="18" rx="1"/><circle cx="5.5" cy="15" r="1"/><circle cx="12" cy="15" r="1"/><circle cx="18.5" cy="15" r="1"/></symbol>
+    <symbol id="coins" viewBox="0 0 24 24"><ellipse cx="14" cy="5.5" rx="6.5" ry="2.5"/><path d="M7.5 5.5v4c0 1.4 2.9 2.5 6.5 2.5s6.5-1.1 6.5-2.5v-4"/><path d="M20.5 9.5v4c0 1.4-2.9 2.5-6.5 2.5"/><ellipse cx="9.5" cy="14" rx="6.5" ry="2.5"/><path d="M3 14v4c0 1.4 2.9 2.5 6.5 2.5S16 19.4 16 18v-4"/></symbol>
+    <symbol id="chart" viewBox="0 0 24 24"><path d="M3 21h18"/><rect x="4.5" y="14" width="3" height="5"/><rect x="10.5" y="10" width="3" height="9"/><rect x="16.5" y="12" width="3" height="7"/><path d="m4 10 5-4 4 3 7-6M16 3h4v4"/></symbol>
+    <symbol id="dl" viewBox="0 0 24 24"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+    <symbol id="send" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></symbol>
+    <symbol id="cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></symbol>
+    <symbol id="award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.5 14 -1.5 8 5-3 5 3-1.5-8"/></symbol>
+    <symbol id="cert" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M7 9h10M7 12.5h6"/><circle cx="17" cy="17.5" r="2.5"/><path d="m15.8 19.7-.8 2.8 2-1 2 1-.8-2.8"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a href="#start" class="brand">
+      <div class="bars"><span></span><span></span><span></span></div>
+      <div class="brand-sep"></div>
+      <div><b>Mohanad Ali</b><small>Finanzbuchhalter</small></div>
+    </a>
+    <nav class="links" id="links">
+      <a href="#start" class="active">Startseite</a>
+      <a href="#ueber">Über mich</a>
+      <a href="#quali">Qualifikationen</a>
+      <a href="#erfahrung">Erfahrung</a>
+      <a href="#kenntnisse">Kenntnisse</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a href="#kontakt" class="btn btn-gold"><svg class="i"><use href="#mail"/></svg>Kontakt aufnehmen</a>
+    <button class="burger" aria-label="Menü" onclick="document.getElementById('links').classList.toggle('open')">
+      <svg class="i" style="width:28px;height:28px" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="start" style="padding:0">
+  <div class="hero-bg" role="img" aria-label="Mohanad Ali am Arbeitsplatz"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="hero-photo-m" role="img" aria-label="Porträt von Mohanad Ali"></div>
+      <span class="pill">Bewerbungsprofil</span>
+      <h1>Finanzbuchhalter</h1>
+      <div class="uline"></div>
+      <p class="tag">Zahlen im Blick – Prozesse effizient – Ihr zuverlässiger Partner im Rechnungswesen.</p>
+      <div class="feats">
+        <div class="feat"><svg viewBox="0 0 24 24"><use href="#coins"/></svg><div>Finanz&shy;buchhaltung</div></div>
+        <div class="feat"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h6"/><path d="M14 3l5 5v3M14 3v5h5M8 10h4M8 13.5h6M8 17h3"/><circle class="g" cx="17.5" cy="17.5" r="3.5"/></svg><div>Debitoren &amp; Kreditoren</div></div>
+        <div class="feat"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="16" height="15" rx="2"/><path d="M3 9.5h16M7.5 3v4M14.5 3v4M7 13h.01M10.5 13h.01M14 13h.01M7 16.5h.01"/><path class="g" d="m15 18 2 2 4-4.5"/></svg><div>Monatsauswertungen &amp; Abschlüsse</div></div>
+        <div class="feat"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><rect x="5" y="14" width="3" height="5"/><rect x="10.5" y="11" width="3" height="8"/><rect x="16" y="8" width="3" height="11"/><path class="g" d="m4 10 6-4 4 2 6-5M16.5 3H20v3.5"/></svg><div>Kosten- &amp; Budgetkontrolle</div></div>
+      </div>
+      <div class="cta">
+        <a class="btn btn-gold2" href="Lebenslauf_Mohanad_Ali.pdf" download><svg class="i"><use href="#dl"/></svg>Lebenslauf (PDF)</a>
+        <a class="btn btn-ghost" href="#kontakt"><svg class="i"><use href="#mail"/></svg>Kontakt aufnehmen</a>
+      </div>
+    </div>
+    <div></div>
+  </div>
+</section>
+
+<div class="wrap strip">
+  <div class="strip-in">
+    <div><svg class="i"><use href="#user"/></svg><b>Mohanad Ali</b></div>
+    <div><svg class="i"><use href="#pin"/></svg>Paderborn, Deutschland</div>
+    <a href="mailto:Muhannad4007@gmail.com"><svg class="i"><use href="#mail"/></svg>Muhannad4007@gmail.com</a>
+    <a href="tel:+4917647336092"><svg class="i"><use href="#phone"/></svg>0176 47336092</a>
+  </div>
+</div>
+
+<section id="ueber">
+  <div class="wrap about">
+    <div class="reveal">
+      <div class="sec-head"><div class="eyebrow">Über mich</div><h2>Strukturiert, zuverlässig, genau.</h2></div>
+      <p>Seit über zehn Jahren arbeite ich im Rechnungswesen – zuerst sechs Jahre als Senior Accountant in Amman, seit 2018 in Deutschland. Zuletzt war ich fast fünf Jahre in der Finanzbuchhaltung der AWO Paderborn tätig: Zahlungsverkehr, Kontenabstimmung, Umsatzsteuer-Voranmeldung und Anlagenbuchhaltung gehörten zu meinem Alltag.</p>
+      <p>Meinen jordanischen Abschluss hat die IHK FOSA als gleichwertig mit dem deutschen Geprüften Controller anerkannt. Mit DATEV, Diamant und SAP arbeite ich sicher, und Excel ist mein tägliches Werkzeug.</p>
+    </div>
+    <div class="stats reveal">
+      <div class="stat hl"><strong>10+</strong><span>Jahre im Rechnungswesen</span></div>
+      <div class="stat"><strong>~6</strong><span>Jahre Praxis in Deutschland</span></div>
+      <div class="stat"><strong>IHK</strong><span>Gleichwertigkeit Geprüfter Controller</span></div>
+      <div class="stat"><strong>3</strong><span>Sprachen: Deutsch, Englisch, Arabisch</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="quali" class="white">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="eyebrow">Qualifikationen</div><h2>Ausbildung &amp; Anerkennung</h2></div>
+    <div class="cards">
+      <div class="card reveal"><div class="ic"><svg class="i"><use href="#award"/></svg></div>
+        <h3>Gleichwertig mit „Geprüfter Controller“</h3><div class="meta">IHK FOSA, Nürnberg · 12/2016</div>
+        <p>Offizieller Bescheid nach § 4 BQFG – Ausbildung und Berufserfahrung als gleichwertig mit dem deutschen Referenzberuf anerkannt.</p></div>
+      <div class="card reveal"><div class="ic"><svg class="i"><use href="#cert"/></svg></div>
+        <h3>Betriebliche Rechnungssysteme</h3><div class="meta">die Sprachwerkstatt, Paderborn · 12/2017 – 06/2018</div>
+        <p>Buchführung, Kosten- und Leistungsrechnung, Controlling, Jahresabschluss und DATEV Kanzlei-Rechnungswesen pro.</p></div>
+      <div class="card reveal"><div class="ic"><svg class="i"><use href="#cap"/></svg></div>
+        <h3>Bachelor in Buchhaltung</h3><div class="meta">Al al-Bayt University, Jordanien · 2005 – 2009</div>
+        <p>Vierjähriges Studium mit Schwerpunkten in Finanz-, Kosten- und Steuerbuchhaltung, Rechnungsprüfung und Controlling.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="erfahrung">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="eyebrow">Erfahrung</div><h2>Beruflicher Werdegang</h2></div>
+    <div class="timeline">
+      <div class="t-item reveal"><div class="t-box">
+        <div class="t-top"><h3>Mitarbeiter Finanzen und Controlling</h3><span class="date">03/2026 – 09/2026</span></div>
+        <div class="org">MZG Bad Lippspringe</div>
+      </div></div>
+      <div class="t-item reveal"><div class="t-box">
+        <div class="t-top"><h3>Finanzbuchhalter</h3><span class="date">12/2020 – 08/2025</span></div>
+        <div class="org">AWO Kreisverband Paderborn e. V.</div>
+        <ul>
+          <li>Zahlungsverkehr mit Diamant und SFirm</li>
+          <li>Vorkontierung und Erfassung der Kontoauszüge</li>
+          <li>Kontenabstimmung Debitoren, Kreditoren, Sachkonten</li>
+          <li>Umsatzsteuer-Voranmeldung</li>
+          <li>Anlagenbuchhaltung</li>
+          <li>Buchungsimport von Rechnungen über Diamant</li>
+          <li>Wirtschaftsplan-Tabellen und Zuschusslisten (Excel)</li>
+          <li>Monatsauswertungen und Gewinnermittlung</li>
+        </ul>
+      </div></div>
+      <div class="t-item reveal"><div class="t-box">
+        <div class="t-top"><h3>Buchhalter</h3><span class="date">06/2019 – 09/2020</span></div>
+        <div class="org">Hematek GmbH, Paderborn</div>
+      </div></div>
+      <div class="t-item reveal"><div class="t-box">
+        <div class="t-top"><h3>Praktikant Finanz- und Lohnbuchhaltung</h3><span class="date">04/2018 – 06/2018</span></div>
+        <div class="org">Steuerberaterinnen Biermeyer &amp; Bielesch-Borowicz, Paderborn</div>
+        <ul>
+          <li>Buchen von Belegen in DATEV für verschiedene Mandanten</li>
+          <li>Lohnabrechnung mit DATEV LODAS</li>
+        </ul>
+      </div></div>
+      <div class="t-item reveal"><div class="t-box">
+        <div class="t-top"><h3>Senior Accountant (Leitender Buchhalter)</h3><span class="date">06/2009 – 09/2015</span></div>
+        <div class="org">Bindar Finance &amp; Trading P.L.C., Amman, Jordanien</div>
+        <ul>
+          <li>Finanz- und Lohnbuchhaltung, Controlling</li>
+          <li>Jahresabschlussarbeiten</li>
+          <li>Zusammenarbeit mit Steuerberatern und Wirtschaftsprüfern</li>
+        </ul>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section id="kenntnisse" class="white">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="eyebrow">Kenntnisse</div><h2>Software &amp; Sprachen</h2></div>
+    <div class="skills">
+      <div class="panel reveal">
+        <h3>Fachgebiete</h3>
+        <div class="chips" style="margin-bottom:24px">
+          <span class="chip k">Finanzbuchhaltung</span><span class="chip k">Kreditoren</span><span class="chip k">Debitoren</span><span class="chip k">Kontenabstimmung</span><span class="chip k">Zahlungsverkehr</span><span class="chip k">USt-Voranmeldung</span><span class="chip k">Anlagenbuchhaltung</span><span class="chip k">Controlling</span><span class="chip k">Lohnbuchhaltung</span>
+        </div>
+        <h3>Software</h3>
+        <div class="chips">
+          <span class="chip">DATEV Kanzlei-Rechnungswesen</span><span class="chip">DATEV LODAS</span><span class="chip">Diamant</span><span class="chip">SFirm</span><span class="chip">SAP</span><span class="chip">JTL-Wawi</span><span class="chip">MS Excel</span><span class="chip">MS Office</span>
+        </div>
+      </div>
+      <div class="panel reveal">
+        <h3>Sprachen</h3>
+        <div class="lang"><div class="lang-top">Arabisch <span>Muttersprache</span></div><div class="bar"><i style="width:100%"></i></div></div>
+        <div class="lang"><div class="lang-top">Deutsch <span>sehr gut</span></div><div class="bar"><i style="width:85%"></i></div></div>
+        <div class="lang"><div class="lang-top">Englisch <span>gut</span></div><div class="bar"><i style="width:70%"></i></div></div>
+        <h3 style="margin-top:26px">Außerdem</h3>
+        <div class="chips"><span class="chip">DFB-Trainerzertifikat Kinderfußball</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt">
+  <div class="wrap">
+    <div class="contact reveal">
+      <div>
+        <div class="eyebrow" style="color:#cfdbea">Kontakt</div>
+        <h2 style="margin-top:10px">Lassen Sie uns sprechen.</h2>
+        <p>Ich freue mich über Ihre Nachricht und ein persönliches Gespräch.</p>
+        <a class="btn btn-gold" href="Lebenslauf_Mohanad_Ali.pdf" download><svg class="i"><use href="#dl"/></svg>Lebenslauf herunterladen</a>
+      </div>
+      <div class="c-list">
+        <a href="mailto:Muhannad4007@gmail.com"><svg class="i"><use href="#mail"/></svg>Muhannad4007@gmail.com</a>
+        <a href="tel:+4917647336092"><svg class="i"><use href="#phone"/></svg>+49 176 47336092</a>
+        <div><svg class="i"><use href="#pin"/></svg>33102 Paderborn, Deutschland</div>
+        <div class="qr">
+          <div id="qrbox" aria-label="QR-Code zu diesem Profil"></div>
+          <div><b>Profil per QR-Code</b><small id="qrurl"></small><button type="button" id="qrdl">QR-Code herunterladen</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="y"></span> Mohanad Ali · Finanzbuchhalter · Paderborn</footer>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .12});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  const links = [...document.querySelectorAll('.links a')];
+  const secs = links.map(a => document.querySelector(a.getAttribute('href')));
+  addEventListener('scroll', () => {
+    let i = 0; secs.forEach((s, k) => { if (s && s.getBoundingClientRect().top < 140) i = k; });
+    links.forEach((a, k) => a.classList.toggle('active', k === i));
+  }, {passive: true});
+  links.forEach(a => a.addEventListener('click', () => document.getElementById('links').classList.remove('open')));
+</script>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+<script>
+  (function(){
+    var url = location.href.split('#')[0].replace(/index\.html$/, '');
+    document.getElementById('qrurl').textContent = url;
+    if (typeof qrcode === 'undefined') return;
+    var q = qrcode(0, 'M'); q.addData(url); q.make();
+    document.getElementById('qrbox').innerHTML = q.createSvgTag({cellSize: 6, margin: 2, scalable: true});
+    document.getElementById('qrdl').onclick = function(){
+      var a = document.createElement('a'); a.download = 'QR_Mohanad_Ali.png';
+      var c = document.createElement('canvas'), n = q.getModuleCount(), m = 4, s = 20;
+      c.width = c.height = (n + m*2) * s; var x = c.getContext('2d');
+      x.fillStyle = '#fff'; x.fillRect(0,0,c.width,c.height); x.fillStyle = '#0f2742';
+      for (var r=0;r<n;r++) for (var k=0;k<n;k++) if (q.isDark(r,k)) x.fillRect((k+m)*s,(r+m)*s,s,s);
+      a.href = c.toDataURL('image/png'); a.click();
+    };
+  })();
+</script>
+</body>
+</html>
