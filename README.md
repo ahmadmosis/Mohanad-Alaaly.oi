@@ -2,7 +2,6 @@
 
 Dateien:
 - index.html – die Website
-- Lebenslauf_Mohanad_Ali.pdf – ATS-tauglicher Lebenslauf (Download-Button)
 - hero-photo.jpg, mohanad-ali.jpg – Bilder
 
 Veröffentlichen:
